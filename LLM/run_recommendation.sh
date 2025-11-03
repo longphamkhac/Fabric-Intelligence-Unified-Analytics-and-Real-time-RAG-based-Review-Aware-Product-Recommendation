@@ -1,0 +1,1 @@
+python -m streamlit run chat_demo.py --server.port 2001 --server.address 0.0.0.0

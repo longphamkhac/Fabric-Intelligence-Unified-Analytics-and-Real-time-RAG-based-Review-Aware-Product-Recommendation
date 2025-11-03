@@ -1,0 +1,89 @@
+{
+    "doc": "Item Metadata schema",
+    "name": "MetadataSchema",
+    "type": "record",
+    "namespace": "amazonstreaming",
+    "fields": [
+        {
+            "name": "category",
+            "type": "string"
+        },
+        {
+            "name": "parent_product_id",
+            "type": "string"
+        },
+        {
+            "name": "product_title",
+            "type": "string"
+        },
+        {
+            "name": "price",
+            "type": ["null", "float"],
+            "default": null
+        },
+        {
+            "name": "store",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "brand",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "material",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "style",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "color",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "manufacturer",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "features",
+            "type": {
+                "type": "array",
+                "items": "string"
+            },
+            "default": []
+        },
+        {
+            "name": "description",
+            "type": {
+                "type": "array",
+                "items": "string"
+            },
+            "default": []
+        },
+        {
+            "name": "first_available",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "package_dimensions",
+            "type": ["null", "string"],
+            "default": null
+        },
+        {
+            "name": "product_images",
+            "type": {
+                "type": "array",
+                "items": "string"
+            },
+            "default": []
+        }
+    ]
+}
