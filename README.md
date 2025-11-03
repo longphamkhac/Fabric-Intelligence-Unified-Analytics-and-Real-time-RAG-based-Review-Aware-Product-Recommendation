@@ -161,9 +161,9 @@ The overall architecture contains two phases, which are **Offline processing** a
 
     For each product \( p \) and feature \( f \), the **average sentiment score** is calculated as:
 
-    $$
-    \text{FeatureScore}(p, f) = \frac{\sum_{i=1}^{N_{p,f}} s_i}{N_{p,f}}
-    $$
+    <p align="center">
+    <img src="assets/formula_1.png" alt="Formula 1"/>
+    </p>
 
     <p><b>Where:</b></p>
 
@@ -251,13 +251,9 @@ The online processing phase begins when a user submits a natural-language query 
     
     After filtering products, the system computes an overall product score by **average the sentiment scores across all relevant features for each product**. 
 
-    $$
-    \text{OverallScore}(p) = \frac{1}{M_p} \sum_{f=1}^{M_p} 
-    \begin{cases}
-    \text{Score}(p, f), & \text{if } \text{sentiment\_score}(f) = 1 \\
-    1 - \text{Score}(p, f), & \text{if } \text{sentiment\_score}(f) = 0
-    \end{cases}
-    $$
+    <p align="center">
+    <img src="assets/formula_2.png" alt="Formula 2"/>
+    </p>
 
     <p><b>Where:</b></p>
 
